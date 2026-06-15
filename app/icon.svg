@@ -1,0 +1,37 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>TrackAsset Icon</title>
+  <desc>TrackAsset app icon — hexagon with bar chart and upward arrow</desc>
+
+  <!-- Outer hex border -->
+  <polygon
+    points="100,12 178,56 178,144 100,188 22,144 22,56"
+    fill="none"
+    stroke="#111111"
+    stroke-width="6"/>
+
+  <!-- Inner hex filled black -->
+  <polygon
+    points="100,26 164,63 164,137 100,174 36,137 36,63"
+    fill="#111111"/>
+
+  <!-- Bar chart bars (white/gray on black) -->
+  <!-- bar 1 -->
+  <rect x="46"  y="118" width="16" height="28" fill="#555555" rx="3"/>
+  <!-- bar 2 -->
+  <rect x="66"  y="100" width="16" height="46" fill="#999999" rx="3"/>
+  <!-- bar 3 (tallest) -->
+  <rect x="86"  y="76"  width="16" height="70" fill="#ffffff"  rx="3"/>
+  <!-- bar 4 -->
+  <rect x="106" y="88"  width="16" height="58" fill="#cccccc" rx="3"/>
+  <!-- bar 5 -->
+  <rect x="126" y="104" width="16" height="42" fill="#777777" rx="3"/>
+
+  <!-- Upward arrow above tallest bar -->
+  <polyline
+    points="86,70 94,56 102,70"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="3.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"/>
+</svg>

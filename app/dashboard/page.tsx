@@ -9,6 +9,7 @@ import Navbar from "@/components/layout/Navbar";
 import DashboardClient from "@/components/dashboard/DashboardClient";
 import { assetLabel } from "@/lib/assets-catalog";
 import type { AssetType, HoldingView, PortfolioTotals } from "@/types";
+import Footer from "@/components/layout/Footer";
 
 function computeTotals(holdings: HoldingView[]): PortfolioTotals {
   let total = 0;

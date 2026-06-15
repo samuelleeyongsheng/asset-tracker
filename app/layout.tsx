@@ -19,7 +19,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Asset Portfolio Tracker",
-  description: "Monitor your Bitcoin, Ethereum, stocks and more in one unified dashboard.",
+  description: "Monitor your Bitcoin, stocks and more in one unified dashboard.",
 };
 
 export default function RootLayout({
